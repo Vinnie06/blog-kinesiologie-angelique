@@ -1,13 +1,13 @@
 ---
-draft: true
+draft: false
 title: "Sommeil et émotions chez l'enfant : comment la kinésiologie peut les apaiser"
-date: "2026-12-26"
-category: "Bébés & Enfants"
-summary: "Exemple de brouillon privé visible uniquement dans /admin : Angélique peut le relire, le modifier et désactiver Brouillon pour le publier !"
-image: "/assets/images/articles/sommeil-emotions-enfant.jpg"
+date: 2026-12-26
+category: Bébés & Enfants
+summary: 'Exemple de brouillon privé visible uniquement dans /admin : Angélique peut le relire, le modifier et désactiver Brouillon pour le publier !'
+image: /assets/images/articles/sommeil-emotions-enfant.jpg
 reading_time: 4
-author: "Angélique Massin"
-keywords: "kinésiologie enfant, sommeil enfant, émotions, Le Vaudreuil, Louviers"
+author: Angélique Massin
+keywords: kinésiologie enfant, sommeil enfant, émotions, Le Vaudreuil, Louviers
 ---
 
 *(Ceci est un exemple de brouillon automatique : tant que la case « Statut Brouillon » reste activée dans `/admin`, cet article reste privé et n'apparaît pas sur le blog public.)*
