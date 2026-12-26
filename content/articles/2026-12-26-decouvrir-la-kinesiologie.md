@@ -1,13 +1,13 @@
 ---
-draft: false
-title: "Découvrir la kinésiologie : une approche douce pour retrouver votre équilibre"
-date: "2026-12-26"
-category: "Kinésiologie"
-summary: "Comment fonctionne la kinésiologie, à qui elle s'adresse et ce que peut vous apporter une séance au Vaudreuil (près de Louviers et Évreux)."
-image: "/assets/images/articles/decouvrir-la-kinesiologie.jpg"
+draft: true
+title: 'Découvrir la kinésiologie : une approche douce pour retrouver votre équilibre'
+date: 2026-12-26
+category: Kinésiologie
+summary: Comment fonctionne la kinésiologie, à qui elle s'adresse et ce que peut vous apporter une séance au Vaudreuil (près de Louviers et Évreux).
+image: /assets/images/articles/decouvrir-la-kinesiologie.jpg
 reading_time: 4
-author: "Angélique Massin"
-keywords: "kinésiologie, Le Vaudreuil, Louviers, Évreux, stress, équilibre émotionnel, bien-être"
+author: Angélique Massin
+keywords: kinésiologie, Le Vaudreuil, Louviers, Évreux, stress, équilibre émotionnel, bien-être
 ---
 
 Il arrive que le quotidien, les responsabilités ou certaines étapes de vie laissent une empreinte silencieuse dans notre corps : tensions persistantes, sommeil agité, fatigue émotionnelle ou sentiment de tourner en rond. La **kinésiologie** propose un espace d'écoute bienveillant pour libérer ces blocages en douceur.
