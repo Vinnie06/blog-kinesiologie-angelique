@@ -1,15 +1,13 @@
 ---
-draft: true
+draft: false
 title: Apaiser le stress et la charge mentale grâce à la kinésiologie
-date: '2026-12-26'
+date: 2026-12-26
 category: Kinésiologie
-summary: Découvrez comment la kinésiologie vous aide à relâcher la pression, alléger
-  votre esprit et retrouver un équilibre émotionnel durable au Vaudreuil.
+summary: Découvrez comment la kinésiologie vous aide à relâcher la pression, alléger votre esprit et retrouver un équilibre émotionnel durable au Vaudreuil.
 image: /assets/images/articles/apaiser-le-stress-et-la-charge-mentale-grace-a-la-kinesiologie.jpg
 reading_time: 4
 author: Angélique Massin
-keywords: kinésiologie, stress, charge mentale, bien-être, Le Vaudreuil, équilibre
-  émotionnel, détente
+keywords: kinésiologie, stress, charge mentale, bien-être, Le Vaudreuil, équilibre émotionnel, détente
 ---
 
 Entre les obligations professionnelles, la gestion du foyer, les imprévus du quotidien et le tourbillon de nos pensées, il est facile de se sentir submergé. La charge mentale s'installe insidieusement, alourdissant nos journées et épuisant notre corps. Si vous ressentez cette fatigue persistante, sachez que vous n'êtes pas seul(e) et qu'il existe des chemins doux pour retrouver la sérénité. Je vous propose de découvrir comment la kinésiologie peut vous accompagner vers un apaisement profond.
