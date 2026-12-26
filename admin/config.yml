@@ -6,8 +6,8 @@ backend:
   branch: main
 
 locale: fr
-site_url: https://blog.kinesiologue-levaudreuil-louviers.fr
-display_url: https://blog.kinesiologue-levaudreuil-louviers.fr
+site_url: https://vinnie06.github.io/blog-kinesiologie-angelique
+display_url: https://vinnie06.github.io/blog-kinesiologie-angelique
 logo_url: ../assets/images/logo.png
 
 media_folder: assets/images/articles
@@ -20,7 +20,7 @@ collections:
     folder: content/articles
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
-    summary: "{{#if draft}}📝 BROUILLON · {{else}}✅ PUBLIÉ · {{/if}}{{title}} ({{date}})"
+    summary: "{{title}} ({{date}} · {{category}})"
     sortable_fields:
       - date
       - title
