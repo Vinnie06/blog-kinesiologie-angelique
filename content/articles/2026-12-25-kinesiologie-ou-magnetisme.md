@@ -1,5 +1,5 @@
 ---
-draft: false
+draft: true
 title: "Kinésiologie ou magnétisme : comment choisir l'accompagnement qui vous correspond ?"
 date: 2026-12-25
 category: Magnétisme
