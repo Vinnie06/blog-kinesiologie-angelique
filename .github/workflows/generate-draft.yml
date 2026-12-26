@@ -1,0 +1,68 @@
+name: Générer un Brouillon Automatique (2x par semaine)
+
+on:
+  schedule:
+    # Mardi et Vendredi à 08h30 heure de Paris (07h30 UTC en hiver)
+    - cron: "30 7 * * 2,5"
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Sujet personnalisé (laisser vide pour choix automatique)"
+        required: false
+        default: ""
+      category:
+        description: "Catégorie (optionnel)"
+        required: false
+        type: choice
+        options:
+          - "Kinésiologie"
+          - "Bébés & Enfants"
+          - "Gestion du stress & Émotions"
+          - "Magnétisme"
+          - "Magnétisme animaux"
+          - "Actualités du cabinet"
+        default: "Kinésiologie"
+
+permissions:
+  contents: write
+
+jobs:
+  create-draft:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      - name: Générer un brouillon privé + e-mail à Angélique
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NOTIFY_EMAIL: ${{ vars.NOTIFY_EMAIL || 'angemiel.kinesiologue@gmail.com' }}
+          BLOG_BASE_URL: ${{ vars.BLOG_BASE_URL || 'https://blog.kinesiologue-levaudreuil-louviers.fr' }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_SENDER_EMAIL: ${{ secrets.BREVO_SENDER_EMAIL }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: |
+          if [ -n "${{ github.event.inputs.topic }}" ]; then
+            python scripts/generate_draft.py --topic "${{ github.event.inputs.topic }}" --category "${{ github.event.inputs.category }}"
+          else
+            python scripts/generate_draft.py
+          fi
+
+      - name: Enregistrer le brouillon sur GitHub (visible dans /admin)
+        run: |
+          git config user.name "Assistant Blog Angélique"
+          git config user.email "actions@github.com"
+          git add content/articles assets/images/articles
+          git diff --cached --quiet || git commit -m "📝 Nouveau brouillon automatique prêt à relire dans /admin"
+          git push

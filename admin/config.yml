@@ -1,0 +1,97 @@
+# Configuration de l'espace d'édition visuel d'Angélique (/admin)
+# Remplacez "VOTRE_COMPTE_GITHUB/blog-kinesiologie-angelique" par votre vrai dépôt GitHub.
+backend:
+  name: github
+  repo: Vinnie06/blog-kinesiologie-angelique
+  branch: main
+
+locale: fr
+site_url: https://blog.kinesiologue-levaudreuil-louviers.fr
+display_url: https://blog.kinesiologue-levaudreuil-louviers.fr
+logo_url: ../assets/images/logo.png
+
+media_folder: assets/images/articles
+public_folder: /assets/images/articles
+
+collections:
+  - name: articles
+    label: Articles du Blog
+    label_singular: Article
+    folder: content/articles
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{#if draft}}📝 BROUILLON · {{else}}✅ PUBLIÉ · {{/if}}{{title}} ({{date}})"
+    sortable_fields:
+      - date
+      - title
+      - draft
+    view_filters:
+      - label: "📝 Brouillons à valider"
+        field: draft
+        pattern: true
+      - label: "✅ Articles publiés"
+        field: draft
+        pattern: false
+      - label: "Kinésiologie"
+        field: category
+        pattern: "Kinésiologie"
+      - label: "Bébés & Enfants"
+        field: category
+        pattern: "Bébés & Enfants"
+      - label: "Magnétisme"
+        field: category
+        pattern: "Magnétisme"
+      - label: "Actualités du cabinet"
+        field: category
+        pattern: "Actualités du cabinet"
+    fields:
+      - label: "Statut Brouillon (désactiver pour publier sur le blog)"
+        name: draft
+        widget: boolean
+        default: true
+        hint: "Tant que cette case est activée, l'article reste en brouillon privé. Désactivez-la puis cliquez sur Enregistrer pour publier !"
+      - label: "Titre de l'article"
+        name: title
+        widget: string
+      - label: "Date de publication"
+        name: date
+        widget: datetime
+        format: "YYYY-MM-DD"
+        date_format: "DD/MM/YYYY"
+        time_format: false
+      - label: "Catégorie"
+        name: category
+        widget: select
+        options:
+          - "Kinésiologie"
+          - "Bébés & Enfants"
+          - "Gestion du stress & Émotions"
+          - "Magnétisme"
+          - "Magnétisme animaux"
+          - "Actualités du cabinet"
+        default: "Kinésiologie"
+      - label: "Résumé court (affiché sur la carte et Google)"
+        name: summary
+        widget: text
+      - label: "Photo d'illustration"
+        name: image
+        widget: image
+        required: false
+        hint: "Vous pouvez importer votre propre photo ou conserver celle générée automatiquement."
+      - label: "Temps de lecture (minutes)"
+        name: reading_time
+        widget: number
+        default: 4
+        value_type: int
+      - label: "Auteur"
+        name: author
+        widget: string
+        default: "Angélique Massin"
+      - label: "Mots-clés SEO (séparés par des virgules)"
+        name: keywords
+        widget: string
+        required: false
+        default: "kinésiologie, Le Vaudreuil, Louviers, Évreux, bien-être"
+      - label: "Contenu de l'article"
+        name: body
+        widget: markdown
