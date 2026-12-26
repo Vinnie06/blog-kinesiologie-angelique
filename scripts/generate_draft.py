@@ -129,17 +129,36 @@ RÈGLES STRICTES (déontologie & qualité) :
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
-            "temperature": 0.72,
+            "temperature": 0.7,
+            "maxOutputTokens": 4096,
             "responseMimeType": "application/json",
+            "responseSchema": {
+                "type": "OBJECT",
+                "properties": {
+                    "title": {"type": "STRING"},
+                    "summary": {"type": "STRING"},
+                    "keywords": {"type": "STRING"},
+                    "reading_time": {"type": "INTEGER"},
+                    "image_prompt": {"type": "STRING"},
+                    "body_markdown": {"type": "STRING"},
+                },
+                "required": ["title", "summary", "keywords", "reading_time", "image_prompt", "body_markdown"],
+            },
         },
     }
-    r = requests.post(url, json=payload, timeout=60)
-    r.raise_for_status()
-    data = r.json()
-    text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
-    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.S)
-    parsed = json.loads(text)
-    return parsed
+    last_err = None
+    for attempt in range(1, 3):
+        try:
+            r = requests.post(url, json=payload, timeout=75)
+            r.raise_for_status()
+            data = r.json()
+            text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
+            text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.S)
+            return json.loads(text)
+        except Exception as exc:
+            last_err = exc
+            print(f"[DRAFT] Tentative {attempt}/2 échouée ({exc}), nouvelle tentative...")
+    raise RuntimeError(f"Échec génération Gemini après 2 tentatives : {last_err}")
 
 
 def generate_cover_image(api_key: str, image_prompt: str, slug: str) -> str:
