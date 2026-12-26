@@ -1,13 +1,13 @@
 ---
-draft: false
+draft: true
 title: "Kinésiologie ou magnétisme : comment choisir l'accompagnement qui vous correspond ?"
-date: "2026-12-25"
-category: "Magnétisme"
-summary: "Découvrez la complémentarité entre la kinésiologie et le magnétisme pour apaiser le stress, relâcher les tensions et retrouver de la sérénité."
-image: "/assets/images/articles/kinesiologie-ou-magnetisme.jpg"
+date: 2026-12-25
+category: Magnétisme
+summary: Découvrez la complémentarité entre la kinésiologie et le magnétisme pour apaiser le stress, relâcher les tensions et retrouver de la sérénité.
+image: /assets/images/articles/kinesiologie-ou-magnetisme.jpg
 reading_time: 4
-author: "Angélique Massin"
-keywords: "magnétisme, kinésiologie, Le Vaudreuil, Louviers, détente, harmonisation énergétique"
+author: Angélique Massin
+keywords: magnétisme, kinésiologie, Le Vaudreuil, Louviers, détente, harmonisation énergétique
 ---
 
 Lorsque l'on ressent le besoin de souffler ou de débloquer une situation pesante, il n'est pas toujours évident de savoir vers quelle pratique se tourner. Au cabinet au Vaudreuil, je propose **deux approches complémentaires** : la kinésiologie et le magnétisme.
