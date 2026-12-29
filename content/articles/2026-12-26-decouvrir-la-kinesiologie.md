@@ -1,5 +1,5 @@
 ---
-draft: false
+draft: true
 title: 'Découvrir la kinésiologie : une approche douce pour retrouver votre équilibre'
 date: 2026-12-26
 category: Kinésiologie
