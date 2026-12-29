@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: Apaiser le stress et la charge mentale grâce à la kinésiologie
 date: 2026-12-26
 category: Kinésiologie
